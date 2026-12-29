@@ -11,7 +11,7 @@ Excel, PostgreSQL, Python (Google Colab), R, Tableau, GitHub
 
 ## Project Status
 - [x] Data collection
-- [ ] Data cleaning
+- [x] Data cleaning
 - [ ] Analysis
 - [ ] Dashboard
 - [ ] Recommendations
