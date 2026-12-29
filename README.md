@@ -1,2 +1,17 @@
-# superstore-profitability
-This project analyzes Sample Superstore sales data (2014–2017) to understand why high sales do not always lead to high profit. It examines how discounts, products, and regions relate to profitability using Excel, PostgreSQL, Python, R, and Tableau. The final output is an interactive dashboard with business recommendations.
+# Superstore Profitability Analysis
+
+## Project Objective
+This project analyzes Sample Superstore sales data to understand why high sales do not always lead to high profit. It focuses on how discounts, products, and regions relate to profitability.
+
+## Data Source
+Sample Superstore dataset from Kaggle (vivek468), downloaded in December 2026.
+
+## Tools
+Excel, PostgreSQL, Python (Google Colab), R, Tableau, GitHub
+
+## Project Status
+- [x] Data collection
+- [ ] Data cleaning
+- [ ] Analysis
+- [ ] Dashboard
+- [ ] Recommendations
